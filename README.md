@@ -125,3 +125,11 @@ Every boot.img contains the latest su and SELinux policy.
 The matching APK is available at [play.google.com/store/apps/details?id=me.phh.superuser](https://play.google.com/store/apps/details?id=me.phh.superuser).
 
 If you want to add some ROMs or boot.img configurations into the auto-builder, open a pull-request or create an issue at [github.com/phhusson/super-bootimg/tree/master/known-imgs](https://github.com/phhusson/super-bootimg/tree/master/known-imgs).
+
+---
+
+## Maintainer
+
+**Sunmughan Swamy** — Founder and CEO, [Codeair Software Solutions](https://codeair.tech)
+
+GitHub: https://github.com/sunmughan
